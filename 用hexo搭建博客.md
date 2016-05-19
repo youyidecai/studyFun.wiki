@@ -1,3 +1,5 @@
+参考的网站：http://www.jianshu.com/p/05289a4bc8b2#
+
 已经安装了以下的hexo插件
 npm install hexo-generator-index --save
 
