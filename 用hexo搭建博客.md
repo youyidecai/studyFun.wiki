@@ -77,3 +77,5 @@ npm install hexo-generator-sitemap@1 --save
 `error: failed to execute prompt script (exit code 1)`
 
 `fatal: could not read Username for 'https://github.com': No error`
+
+可能是需要添加域名
