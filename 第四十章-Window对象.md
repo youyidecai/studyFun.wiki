@@ -10,6 +10,10 @@ Window对象的一个重要属性为document，它引用Document对象（表示�
 
 3.Element对象。
 
+4.history引用的是该窗口的History对象
+
+History对象用来把窗口的浏览历史用文档和文档状态列表的形式表示。
+
 js代码封装在onload事件处理程序里。
 
 tips:内容（HTML）和行为（JS）尽量保持分离。
