@@ -39,3 +39,5 @@
 
 readyState是一个整数，制定了HTTP请求的状态。
 
+
+
